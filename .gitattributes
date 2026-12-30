@@ -1,0 +1,10 @@
+*.js linguist-language=JavaScript
+*.jsx linguist-language=JavaScript
+*.css linguist-language=CSS
+*.html linguist-language=HTML
+
+bun.lock linguist-detectable=false
+package-lock.json linguist-detectable=false
+*.config.js linguist-detectable=false
+*.json linguist-detectable=false
+metadata.json linguist-detectable=false

@@ -1,0 +1,6 @@
+{
+  "name": "CatalogAPI — Full-Stack Deploy + Accessibility",
+  "description": "Complete full-stack application combining frontend components and PostgreSQL API, with Vercel deployment, Lighthouse audits, bundle optimization, and Vitest unit tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
